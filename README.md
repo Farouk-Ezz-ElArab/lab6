@@ -11,8 +11,8 @@
     make
 
 ## Run
-    ./lab6 < 01a-input.txt
-    cat 01a-input.txt | ./lab6
+    ./lab6 < testcases/01a-input.txt
+    cat testcases/01a-input.txt | ./lab6
 
 ## Test
     ./lab6 < testcases/01a-input.txt
