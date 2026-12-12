@@ -14,6 +14,15 @@
     ./lab6 < 01a-input.txt
     cat 01a-input.txt | ./lab6
 
+## Test
+    ./lab6 < testcases/01a-input.txt
+
+    ./lab6 < testcases/01a-input.txt | diff testcases/01a-output.txt -
+
+    for f in testcases/*-input.txt; do
+    ./lab6 < $f | diff -q ${f%-input.txt}-output.txt - > /dev/null && echo "PASS $f" || echo "FAIL $f"
+    done
+
 ## Notes
 - Policies: 1 FCFS, 2-q RR, 3 SPN, 4 SRT, 5 HRRN, 6 FB-1, 7 FB-2i, 8-q Aging.
 - Aging has no service times, so it is only available in `trace` mode.
